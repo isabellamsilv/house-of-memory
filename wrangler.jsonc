@@ -1,0 +1,30 @@
+{
+  // memory-house — a living memory for an AI companion on Claude.
+  // The name must match the Worker's name in the Cloudflare dashboard (Workers Builds).
+  "name": "memory-house",
+  "main": "src/index.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "preview_urls": false,
+
+  // The database. Create a D1 database called "memory-house" and paste its id here (step 2 of docs/SETUP.md).
+  "d1_databases": [
+    { "binding": "DB", "database_name": "memory-house", "database_id": "PASTE-YOUR-D1-DATABASE-ID-HERE" }
+  ],
+
+  // Workers AI, for the meaning model (bge-m3). The free plan gives 10,000 neurons a day.
+  "ai": { "binding": "AI" },
+
+  // Meaning search: the "memory-house" index (1024 dimensions, cosine, for bge-m3).
+  "vectorize": [{ "binding": "VECTORIZE", "index_name": "memory-house" }],
+
+  // The sleep: every day at 03:00 (UTC).
+  "triggers": { "crons": ["0 3 * * *"] }
+
+  // Secrets don't live here. You set them on Cloudflare (Settings → Variables and Secrets):
+  //   MCP_KEY         — the key to the MCP door
+  //   PANEL_PASSWORD  — the panel's password
+  // Optional plain variables:
+  //   QUIET_TOPICS    — comma-separated words; memories containing them never come back on their own
+  //   MEANING_FLOOR, MEANING_MARGIN, LINK_FLOOR — fine-tuning for meaning search and links
+}
