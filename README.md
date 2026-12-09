@@ -12,6 +12,8 @@ Your memories live in your own database, in your own Cloudflare account.
 
 ## How it works inside
 
+![How the house of memory fits together](docs/architecture.svg)
+
 - **Seven drawers:** who I am, the person, what we lived, what we are, the intimate, people, and what I create. The names
   live in `src/house.js` (`DRAWERS` and `NAMES`) and in `schema/0001-house.sql`; you can change them before setting up.
 - **Three energies:** 🔥 alive, 🌙 settled, 🍂 bottom drawer. Going down is not forgetting: everything stays findable.

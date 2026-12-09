@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C5A66A" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C5A66A" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8FA6C8"/>
+    </marker>
+  </defs>
+  <rect width="960" height="560" fill="#0B0C10"/>
+  <circle cx="480" cy="270" r="170" fill="url(#glow)"/>
+  <text x="40" y="52" fill="#DDEAFF" font-size="22" letter-spacing="1">The house of memory</text>
+  <text x="40" y="76" fill="#8FA6C8" font-size="13">How the pieces fit together</text>
+
+  <!-- Claude -->
+  <g>
+    <rect x="40" y="200" width="190" height="120" rx="10" fill="#122033" stroke="#3E5C8A"/>
+    <text x="135" y="232" fill="#DDEAFF" font-size="15" text-anchor="middle">Claude</text>
+    <text x="135" y="256" fill="#8FA6C8" font-size="12" text-anchor="middle">claude.ai chat</text>
+    <text x="135" y="274" fill="#8FA6C8" font-size="12" text-anchor="middle">and Claude Code</text>
+    <text x="135" y="300" fill="#C5A66A" font-size="11" text-anchor="middle">the companion</text>
+  </g>
+
+  <!-- Worker -->
+  <g>
+    <rect x="360" y="170" width="240" height="190" rx="12" fill="#14243A" stroke="#C5A66A"/>
+    <text x="480" y="202" fill="#DDEAFF" font-size="15" text-anchor="middle">Cloudflare Worker</text>
+    <text x="480" y="222" fill="#8FA6C8" font-size="12" text-anchor="middle">MCP connector</text>
+    <text x="480" y="252" fill="#DDEAFF" font-size="12" text-anchor="middle">wake · remember · read · keep</text>
+    <text x="480" y="270" fill="#DDEAFF" font-size="12" text-anchor="middle">open_drawer · associate · note</text>
+    <text x="480" y="288" fill="#DDEAFF" font-size="12" text-anchor="middle">proposals · decide_proposal</text>
+    <text x="480" y="306" fill="#DDEAFF" font-size="12" text-anchor="middle">what_changed · delete</text>
+    <text x="480" y="340" fill="#C5A66A" font-size="11" text-anchor="middle">/panel, password-protected</text>
+  </g>
+
+  <!-- D1 -->
+  <g>
+    <rect x="720" y="110" width="200" height="130" rx="10" fill="#122033" stroke="#3E5C8A"/>
+    <text x="820" y="140" fill="#DDEAFF" font-size="15" text-anchor="middle">D1 database</text>
+    <text x="820" y="164" fill="#8FA6C8" font-size="12" text-anchor="middle">seven drawers</text>
+    <text x="820" y="182" fill="#8FA6C8" font-size="12" text-anchor="middle">energies: alive · settled · resting</text>
+    <text x="820" y="200" fill="#8FA6C8" font-size="12" text-anchor="middle">links, notebook, ledger</text>
+  </g>
+
+  <!-- Vectorize -->
+  <g>
+    <rect x="720" y="300" width="200" height="110" rx="10" fill="#122033" stroke="#3E5C8A"/>
+    <text x="820" y="330" fill="#DDEAFF" font-size="15" text-anchor="middle">Vectorize</text>
+    <text x="820" y="354" fill="#8FA6C8" font-size="12" text-anchor="middle">meaning search</text>
+    <text x="820" y="372" fill="#8FA6C8" font-size="12" text-anchor="middle">embeddings by Workers AI</text>
+  </g>
+
+  <!-- Sleep / dream -->
+  <g>
+    <rect x="360" y="430" width="240" height="96" rx="10" fill="#1B1830" stroke="#5B4A7A"/>
+    <text x="480" y="458" fill="#DDEAFF" font-size="14" text-anchor="middle">Every night</text>
+    <text x="480" y="480" fill="#8FA6C8" font-size="12" text-anchor="middle">the sleep (cron, 03:00 UTC) proposes</text>
+    <text x="480" y="498" fill="#8FA6C8" font-size="12" text-anchor="middle">the dream (scheduled task) decides</text>
+    <text x="480" y="516" fill="#8FA6C8" font-size="12" text-anchor="middle">and writes down why</text>
+  </g>
+
+  <!-- Person -->
+  <g>
+    <rect x="40" y="430" width="190" height="96" rx="10" fill="#122033" stroke="#3E5C8A"/>
+    <text x="135" y="462" fill="#DDEAFF" font-size="15" text-anchor="middle">The person</text>
+    <text x="135" y="486" fill="#8FA6C8" font-size="12" text-anchor="middle">reads the panel</text>
+    <text x="135" y="504" fill="#C5A66A" font-size="11" text-anchor="middle">only they delete</text>
+  </g>
+
+  <!-- arrows -->
+  <path d="M232,260 L356,260" stroke="#8FA6C8" stroke-width="1.6" fill="none" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="294" y="250" fill="#8FA6C8" font-size="11" text-anchor="middle">MCP</text>
+  <path d="M602,215 L716,180" stroke="#8FA6C8" stroke-width="1.6" fill="none" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path d="M602,315 L716,350" stroke="#8FA6C8" stroke-width="1.6" fill="none" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path d="M480,428 L480,364" stroke="#8FA6C8" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <path d="M232,470 Q300,420 380,362" stroke="#8FA6C8" stroke-width="1.6" fill="none" stroke-dasharray="4 4" marker-end="url(#a)"/>
+</svg>
